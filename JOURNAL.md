@@ -25,3 +25,13 @@ So, I worked on the schematic. I added resistors to the SUBc, connected like the
 https://lapse.hackclub.com/timelapse/q2PGdiHObc6c
 https://lapse.hackclub.com/timelapse/f0RfLnmQCNTE
 **Total time spent: 3 hours**
+
+# 12/21/2026: Continuing the PCB
+
+So I continued the PCB. I added the C43131 DAC, after some considerable scouring online for the footprint and symbols, then starting working on wiring it up. It needed a lot of capacitors, but I'm contemplating on wheterh to use x5r, x7r, or soome other capacitors. I want something compact enough to fit inside an MP3 player.
+<img width="2082" height="1164" alt="image" src="https://github.com/user-attachments/assets/32fff7fb-cdd5-459e-b575-92727c1253a0" />
+
+https://lapse.hackclub.com/timelapse/tLN8cdnVNMRl
+https://lapse.hackclub.com/timelapse/0KHevGiSIfT6
+
+**Total time spent: 2.2 hours**
