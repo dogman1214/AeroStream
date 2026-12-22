@@ -1,0 +1,11 @@
+0.100 µF (C6, C7, C11, and upcoming level shifter caps): 0805, X7R, 16.000 V or 25.000 V
+
+1.000 µF (C1, C2, C5): 0805, X7R, 16.000 V or 25.000 V
+
+2.200 µF (C8, C9, plus the 6 charge pump and negative VA caps next): 0805, X7R, 16.000 V or 25.000 V (gives plenty of margin for the charge pump rails swinging to 3.000 V and negative 3.000 V)
+
+4.700 µF (C10 on VP): 0805, X7R (or X5R), 16.000 V or 25.000 V
+
+10.000 µF (C3, C4 on U3): 0805, X5R (or X7R), 16.000 V or 25.000 V
+
+15.000 µF (FILT positive and FILT negative caps next): 0805, X5R, 10.000 V or 16.000 V
