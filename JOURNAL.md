@@ -35,3 +35,9 @@ https://lapse.hackclub.com/timelapse/tLN8cdnVNMRl
 https://lapse.hackclub.com/timelapse/0KHevGiSIfT6
 
 **Total time spent: 2.2 hours**
+
+# 12/22/2026: Working on Schematic
+Got some good progress chugging in here. Got DAC Power Architecture and RESET control potentially working. Added a clock via a quartz crystal. So setup up 1.8v to 3.3v level stranslation, wired the headphon e output via 3.5mm jack, Added a display interface. Added the controls and all via a GPIO expander as well. Good progres. nice.
+<img width="1440" height="1149" alt="image" src="https://github.com/user-attachments/assets/e791a0f5-085f-461b-b2ed-86fe71e01926" />
+https://lapse.hackclub.com/timelapse/9kiu6NJ7w0i2
+**Total time spent: 2.6 hours**
