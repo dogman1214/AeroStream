@@ -41,3 +41,17 @@ Got some good progress chugging in here. Got DAC Power Architecture and RESET co
 <img width="1440" height="1149" alt="image" src="https://github.com/user-attachments/assets/e791a0f5-085f-461b-b2ed-86fe71e01926" />
 https://lapse.hackclub.com/timelapse/9kiu6NJ7w0i2
 **Total time spent: 2.6 hours**
+
+# 12/24/2026: Finished Shematic, working on PCB.
+I (hopefully) finished wiring up the schematic. I forgot that I hadd to have RST and BOOT pins since it was an esp32 and I had to program it, so I added that, with the plans of it b eing a small recessed or hidden switch which is only visible when you open the case of the device. I added the battery monitoring, fixedd the proper wiring and everything for power and charging, and cleaned up the schematics. Like one issue was that the Q1 mosfet was swapped around so I had to fix it so the proper ldfow of curent went from Battery to VSYS_RAW not the opposite which would be... disastrous.
+<img width="1889" height="540" alt="image" src="https://github.com/user-attachments/assets/1b3e01dc-9d32-48a9-b21c-0467693984a0" />
+Yeah so ERC shows 0 errors and hella warnings which is good(?)
+FUH I did realize that I have to assign footprints before we get started on the PCB. So there's that. Huss huss huss or something idk.
+lmao wtf is this mess sorting it out in PCB will be hell.
+<img width="1321" height="603" alt="image" src="https://github.com/user-attachments/assets/8171347a-79f0-499d-b4eb-0d9d9ff89b0a" />
+So I was assigning the footprints it was all jolly and everything, but then I realized that I didn't know what footprint to use for a latching illuminated pushbutton swich. So I started searching up models online, but there wasn't anything for the constraints I needed. Argh, so I decided to drop the illuminated part and updated the schematic according to that. I'll just use non-illuminated pushbutton switches. 
+And while deciding to which switches n all, I encountered the conundrum about where the HELL i'll place these. I'll have to choose the correct sizes. The buttosn will all have to be the same height, the regular pushbuttons,latching swithc, and screen n everything. While fo rthe top of the mp3 plaeyer the volume buttons and thier latching thing for power will have to be same height. ARGHGHGHGH. Wait though, I will 3d print like switch caps for all of them,s o i can adjust for them during tghe 3d model... so yeah.
+this is the updated part:
+
+https://lapse.hackclub.com/timelapse/LB3c6kiIiu5-
+
