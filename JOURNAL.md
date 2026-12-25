@@ -51,7 +51,15 @@ lmao wtf is this mess sorting it out in PCB will be hell.
 <img width="1321" height="603" alt="image" src="https://github.com/user-attachments/assets/8171347a-79f0-499d-b4eb-0d9d9ff89b0a" />
 So I was assigning the footprints it was all jolly and everything, but then I realized that I didn't know what footprint to use for a latching illuminated pushbutton swich. So I started searching up models online, but there wasn't anything for the constraints I needed. Argh, so I decided to drop the illuminated part and updated the schematic according to that. I'll just use non-illuminated pushbutton switches. 
 And while deciding to which switches n all, I encountered the conundrum about where the HELL i'll place these. I'll have to choose the correct sizes. The buttosn will all have to be the same height, the regular pushbuttons,latching swithc, and screen n everything. While fo rthe top of the mp3 plaeyer the volume buttons and thier latching thing for power will have to be same height. ARGHGHGHGH. Wait though, I will 3d print like switch caps for all of them,s o i can adjust for them during tghe 3d model... so yeah.
-this is the updated part:
 
+but WAIT! I had my DAC INT pulling a 1v8 port in the audio controller to 3v3, which will damage it. So I routed U6's extra 1v8 port into there. So U1 will get a clean 3v3 signal while U5 will be dealing with 1.8v.
+And then for the battery voltage divider I realized that having it hooked up straight ot the battery will constantly leak voltage, so instead I hooked it up to VSYS. Re-labeled the TVS diodes to be bidirectional just in case.
+And then and then I added capacitors to 3v3 to smoothen out any voltage spikes without browning out 3v3.
+I did a billion tiny repairs like that that i"m too lazy to mention.
+Very cursed, like wth is this: 😭 <img width="905" height="465" alt="image" src="https://github.com/user-attachments/assets/b814ca11-3ab2-47ef-9a15-46261ad9007e" />
+Im tweaking theres still a billion problems to fix I bet I cannNOT trust my work I gotta verify whatber I did...
+<img width="1808" height="1237" alt="image" src="https://github.com/user-attachments/assets/5faa1e81-0c45-4de0-9eac-4c279df016d2" />
+Spent my whole day on this bs
 https://lapse.hackclub.com/timelapse/LB3c6kiIiu5-
-
+https://lapse.hackclub.com/timelapse/wGDYcMhH87-T
+**Total time spent: 5.3 hours**
