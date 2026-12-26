@@ -63,3 +63,12 @@ Spent my whole day on this bs
 https://lapse.hackclub.com/timelapse/LB3c6kiIiu5-
 https://lapse.hackclub.com/timelapse/wGDYcMhH87-T
 **Total time spent: 5.3 hours**
+
+# 12/25/2026: Merry Christmas
+Im just dubughging even more. i realized tyhat the aduio jack didn't really have a proper plug ind etection technology that was isolated, so i just removed detection capability because who even needs it? I fixed some other mistakes and well and lets go to pcb now!
+Alright now on the pcb. hella mess how will i sort ts 😭
+<img width="1471" height="965" alt="image" src="https://github.com/user-attachments/assets/743ab908-312c-4b78-a108-f1e746071e29" />
+Ah chuggin allong
+<img width="1363" height="834" alt="image" src="https://github.com/user-attachments/assets/ee8bc6f6-91cb-4699-aa7c-bbb42d37fe9b" />
+https://lapse.hackclub.com/timelapse/qgWaXfiRkD9H
+**Total time spent: 2.7 hours**
