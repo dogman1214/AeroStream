@@ -72,3 +72,9 @@ Ah chuggin allong
 <img width="1363" height="834" alt="image" src="https://github.com/user-attachments/assets/ee8bc6f6-91cb-4699-aa7c-bbb42d37fe9b" />
 https://lapse.hackclub.com/timelapse/qgWaXfiRkD9H
 **Total time spent: 2.7 hours**
+
+# 12/26/2026: Working on PCB
+So Im continuing to work on the pcb. One thing I do note is that the PCB layout and routing directly determine the audio quality of the IEM. 
+sooo... I think the pcb is done. i don't really know what to say about my progress. I just placed things in places and then wired the routes later. I did a very aesthetic layout, which I hope doesn't  compromize audiop quality. I added like 4 layers cuz no way im doin allat with just front n back. So 2 lays just full of ground n shi so like proper ground. and I added hella ground vias b ecause I heard abnout liuke signal wash or something I might be tweaking so liek that. Its 11:41pm im really tired i don wanna write  no more...
+<img width="1555" height="900" alt="image" src="https://github.com/user-attachments/assets/01d3b6f8-e520-4854-b13a-290913dbd2c1" />
+**Total time spent: 4.9 hours**
