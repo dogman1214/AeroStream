@@ -9,13 +9,13 @@ So I noticed that the market of mp3 players was saturated with iphone like slop,
 
 ## Pictures
 
-### 3D Model (Front — Dead-Front Mirror & Holo UI Preview)
+### 3D Model (Front)
 ![AeroStream 3D Model Front](docs/images/3d-model.png)
 
-### 3D Model (Back — Smooth Curved Detachable Pocket Clip)
+### 3D Model (Back, has a detachable pocket clip)
 ![AeroStream 3D Model Back](docs/images/3d-model-back.png)
 
-### PCB Layout (4-Layer — Top & Bottom)
+### PCB 
 ![AeroStream PCB Top](docs/images/pcb-layout.png)
 ![AeroStream PCB Bottom](docs/images/pcb-back.png)
 
