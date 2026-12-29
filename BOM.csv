@@ -1,0 +1,50 @@
+Category,Reference(s),Qty,Part / Value,Package / Footprint,Est. Unit Price (USD),Est. Line Total (USD),Link,Notes
+IC,U1,1,ESP32-S3-WROOM-1U-N16R8,ESP32-S3-WROOM-1U,5.50,5.50,https://www.digikey.com/en/products/result?keywords=ESP32-S3-WROOM-1U-N16R8,MCU (Wi-Fi/BT disabled in firmware; no ext. antenna)
+IC,U5,1,CS43131-CNZR,QFN40_CS43131-CNZR_CIR,5.50,5.50,https://www.digikey.com/en/products/result?keywords=CS43131-CNZR,32-bit Hi-Fi DAC + Class-H headphone amp
+IC,U2,1,TP4056-42-ESOP8,SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias,0.20,0.20,https://www.lcsc.com/search?q=TP4056%20ESOP8,1S LiPo charger (R4=2k -> ~0.6A)
+IC,U3,1,AP2112K-3.3,SOT-23-5,0.25,0.25,https://www.digikey.com/en/products/result?keywords=AP2112K-3.3TRG1,3.3V 600mA LDO
+IC,U4,1,AP2112K-1.8,SOT-23-5,0.25,0.25,https://www.digikey.com/en/products/result?keywords=AP2112K-1.8TRG1,1.8V 600mA LDO
+IC,U6,1,TXU0304PW,TSSOP-14_4.4x5mm_P0.65mm,0.55,0.55,https://www.digikey.com/en/products/result?keywords=TXU0304PWR,Unidirectional I2S/INT level shifter (1.8V <-> 3.3V)
+IC,U7,1,TXS0102DCT,SSOP-8_2.95x2.8mm_P0.65mm,0.55,0.55,https://www.digikey.com/en/products/result?keywords=TXS0102DCT,Bidirectional I2C level shifter (1.8V <-> 3.3V)
+IC,U8,1,PCA9555PW,TSSOP-24_4.4x7.8mm_P0.65mm,1.20,1.20,https://www.digikey.com/en/products/result?keywords=PCA9555PW,16-bit I2C IO expander (0x20)
+IC,U9,1,USBLC6-2SC6,SOT-23-6,0.35,0.35,https://www.digikey.com/en/products/result?keywords=USBLC6-2SC6,USB-C ESD protection
+Crystal,Y1,1,22.5792 MHz (CL = 6-7 pF),Crystal_SMD_3225-4Pin_3.2x2.5mm_HandSoldering,0.60,0.60,https://www.digikey.com/en/products/result?keywords=22.5792MHz%203225%20crystal%207pF,Must be CL=5-8pF per CS43131 datasheet
+Semiconductor,"Q1,Q3",2,AO3401A / SI2301CDS (Q_PMOS),SOT-23,0.12,0.24,https://www.digikey.com/en/products/result?keywords=AO3401A,Logic-level P-MOSFET (load-share & power switch)
+Semiconductor,Q2,1,BSS138,SOT-23,0.10,0.10,https://www.digikey.com/en/products/result?keywords=BSS138,Inverting MOSFET for CS43131 *RESET
+Semiconductor,Q_BL,1,2N7002 (recommended swap: AO3400A),SOT-23,0.12,0.12,https://www.digikey.com/en/products/result?keywords=AO3400A,Backlight low-side PWM switch; swap to AO3400A for full brightness
+Semiconductor,D1,1,SS14 / B5819W (D_Schottky >=1A),D_SOD-123,0.15,0.15,https://www.digikey.com/en/products/result?keywords=B5819W%20SOD-123,Load-sharing OR diode
+Semiconductor,"D2,D3",2,PESD5V0S1BB (5V <15pF Bidirectional TVS),D_SOD-323,0.20,0.40,https://www.digikey.com/en/products/result?keywords=PESD5V0S1BB,MUST be bidirectional for Class-H headphone swing
+Connector,J2,1,HRO TYPE-C-31-M-12,USB_C_Receptacle_HRO_TYPE-C-31-M-12,0.45,0.45,https://www.lcsc.com/search?q=TYPE-C-31-M-12,USB-C 16P receptacle
+Connector,J3,1,Molex 104031-0811,microSD_HC_Molex_104031-0811,2.20,2.20,https://www.digikey.com/en/products/result?keywords=104031-0811,Push-pull microSD slot with detect switch
+Connector,J4,1,CUI SJ1-3535NG,Jack_3.5mm_CUI_SJ1-3535NG_Horizontal,1.10,1.10,https://www.digikey.com/en/products/result?keywords=SJ1-3535NG,3.5mm stereo headphone jack
+Connector,J5,1,Hirose FH12-12S-0.5SH(55),Hirose_FH12-12S-0.5SH_1x12-1MP_P0.50mm_Horizontal,1.40,1.40,https://www.digikey.com/en/products/result?keywords=FH12-12S-0.5SH,12-pin 0.50mm bottom-contact ZIF for ER-TFT2.79-2
+Connector,J1,1,BAT_SOLDER_PADS,BAT_SMD_2P_2.4x3.2mm,0.00,0.00,,PCB pads only - solder LiPo battery leads directly (do not buy)
+PCB Feature,NT2,1,NetTie_4,NetTie-4_SMD_Pad0.5mm,0.00,0.00,,PCB copper feature only (do not buy)
+PCB Feature,"TP1,TP2",2,TestPoint,TestPoint_Pad_D1.5mm,0.00,0.00,,PCB test pads only (UART TX/RX; do not buy)
+Switch,"POWER1,SW_REPEAT1,SW_SHUFFLE1",3,E-Switch TL2201EEYA,SW_TL2201EEYA,1.15,3.45,https://www.digikey.com/en/products/result?keywords=TL2201EEYA,DPDT latching pushbutton switches
+Switch,"BTN_BACK1,BTN_BOOT1,BTN_EQ1,BTN_RST1",4,Omron B3U-1000P,SW_SPST_B3U-1000P,0.45,1.80,https://www.digikey.com/en/products/result?keywords=B3U-1000P,Top-actuated SMD tactile switches
+Switch,"BTN_CENTER1,BTN_DOWN1,BTN_LEFT1,BTN_RIGHT1,BTN_UP1",5,Omron B3S-1000,SW_SPST_B3S-1000,0.55,2.75,https://www.digikey.com/en/products/result?keywords=B3S-1000,D-pad SMD tactile switches
+Switch,"BTN_PLAY1,BTN_PREV1,BTN_SKIP1,BTN_VOL_DOWN1,BTN_VOL_UP1",5,Omron B3U-3000P,SW_SPST_B3U-3000P,0.55,2.75,https://www.digikey.com/en/products/result?keywords=B3U-3000P,Side-actuated SMD tactile switches (top rail)
+Capacitor,"C12,C14",2,15 uF 10V+ X5R/X7R,C_0805_2012Metric,0.20,0.40,https://www.digikey.com/en/products/result?keywords=15uF%2010V%200805%20X5R%20X7R,CS43131 FILT+/FILT-; use 10V+ to minimize DC-bias derating
+Capacitor,"C3,C4,C28,C30,C34",5,10 uF ceramic,C_0805_2012Metric,0.10,0.50,https://www.digikey.com/en/products/result?keywords=10uF%2010V%200805%20X5R,Rail & battery bulk decoupling
+Capacitor,"C10,C33",2,4.7 uF ceramic,C_0603_1608Metric,0.06,0.12,https://www.digikey.com/en/products/result?keywords=4.7uF%2010V%200603%20X5R,VSYS & VBUS decoupling
+Capacitor,"C1,C2,C8,C9,C13,C15,C16,C17,C18,C19",10,2.2 uF X5R/X7R,C_0603_1608Metric,0.05,0.50,https://www.digikey.com/en/products/result?keywords=2.2uF%2010V%200603%20X5R,LDO output & CS43131 charge-pump caps
+Capacitor,C5,1,1 uF ceramic,C_0603_1608Metric,0.04,0.04,https://www.digikey.com/en/products/result?keywords=1uF%2010V%200603%20X5R,ESP32-S3 EN RC delay
+Capacitor,"C6,C7,C11,C22,C23,C24,C25,C26,C27,C29,C31",11,0.1 uF ceramic,C_0603_1608Metric,0.02,0.22,https://www.digikey.com/en/products/result?keywords=0.1uF%2016V%200603%20X7R,Local IC decoupling
+Capacitor,"C20,C21",2,8.2 pF C0G (or 6.8 pF),C_0603_1608Metric,0.05,0.10,https://www.digikey.com/en/products/result?keywords=8.2pF%2050V%200603%20C0G,Crystal load caps (match Y1 CL)
+Resistor,R_BL,1,15 Ohm (recommended swap: 4.7 Ohm),R_0603_1608Metric,0.02,0.02,https://www.digikey.com/en/products/result?keywords=4.7%20Ohm%200603%201%25,Backlight current limit; swap to 4.7 Ohm for ~64mA behind mirror
+Resistor,"R10,R17",2,22 Ohm,R_0603_1608Metric,0.02,0.04,https://www.digikey.com/en/products/result?keywords=22%20Ohm%200603%201%25,USB series damping
+Resistor,R21,1,220 Ohm,R_0603_1608Metric,0.02,0.02,https://www.digikey.com/en/products/result?keywords=220%20Ohm%200603%201%25,Reset button current limit
+Resistor,R4,1,2 kOhm,R_0603_1608Metric,0.02,0.02,https://www.digikey.com/en/products/result?keywords=2k%20Ohm%200603%201%25,TP4056 PROG (~0.6A)
+Resistor,"R22,R23,R24,R25",4,4.7 kOhm,R_0603_1608Metric,0.02,0.08,https://www.digikey.com/en/products/result?keywords=4.7k%20Ohm%200603%201%25,I2C pull-ups (3.3V & 1.8V)
+Resistor,"R1,R2",2,5.1 kOhm,R_0603_1608Metric,0.02,0.04,https://www.digikey.com/en/products/result?keywords=5.1k%20Ohm%200603%201%25,USB-C CC1/CC2 pull-downs
+Resistor,"R3,R7,R8,R9,R11,R12,R16,R18,R19,R20",10,10 kOhm,R_0603_1608Metric,0.02,0.20,https://www.digikey.com/en/products/result?keywords=10k%20Ohm%200603%201%25,"SD, EN, BOOT, INT & Q2 pull-ups/pull-downs"
+Resistor,R6,1,47 kOhm,R_0603_1608Metric,0.02,0.02,https://www.digikey.com/en/products/result?keywords=47k%20Ohm%200603%201%25,CS43131 *RESET pull-up (+1V8)
+Resistor,"R5,R13,R14,R15",4,100 kOhm,R_0603_1608Metric,0.02,0.08,https://www.digikey.com/en/products/result?keywords=100k%20Ohm%200603%201%25,"Load-share, power switch & /BAT_ADC divider"
+Off-Board,DISP,1,ER-TFT2.79-2 (2.79in 142x428 NV3007 IPS bare FPC),12-pin 0.50mm FPC,9.50,9.50,https://www.buydisplay.com/search/result?q=ER-TFT2.79-2,Confirm Pin 1 orientation vs PDF before ordering
+Off-Board,BAT,1,504050 1S LiPo Battery (~1000mAh protected),50x40x5mm pouch,6.50,6.50,https://www.amazon.com/s?k=504050+lipo+battery+3.7v+1000mah,Solder to J1 pads on B.Cu
+Mechanical,CASE,1,3D-printed 2-part enclosure (resin/SLA or FDM),AeroStream.blend,12.00,12.00,,Estimated resin print cost (export STL from 3d model/AeroStream.blend)
+Mechanical,MIRROR,1,0.55mm two-way mirror acrylic/polycarbonate sheet,Laser-cut faceplate,4.00,4.00,https://www.amazon.com/s?k=two+way+mirror+acrylic+sheet+50%25,Dead-front mirror sheet (no screen cutout)
+Mechanical,HW,4,M3 fasteners (screws),M3,0.15,0.60,https://www.amazon.com/s?k=M3+countersunk+machine+screws,4x corner bosses
+Fabrication,PCB,1,4-layer PCB fab (92.55x55.05mm; 0.20/0.40mm min via),AeroStream_Ribbon_V2,12.00,12.00,https://jlcpcb.com/,Estimated 5-pack base 4-layer proto (excl. shipping/PCBA)
+,,,,,TOTAL EST. (USD),78.86,,Estimates exclude shipping/taxes; update exact cart prices before final Forge submission
