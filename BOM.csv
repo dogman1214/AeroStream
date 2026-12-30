@@ -1,11 +1,47 @@
-0.100 µF (C6, C7, C11, and upcoming level shifter caps): 0805, X7R, 16.000 V or 25.000 V
-
-1.000 µF (C1, C2, C5): 0805, X7R, 16.000 V or 25.000 V
-
-2.200 µF (C8, C9, plus the 6 charge pump and negative VA caps next): 0805, X7R, 16.000 V or 25.000 V (gives plenty of margin for the charge pump rails swinging to 3.000 V and negative 3.000 V)
-
-4.700 µF (C10 on VP): 0805, X7R (or X5R), 16.000 V or 25.000 V
-
-10.000 µF (C3, C4 on U3): 0805, X5R (or X7R), 16.000 V or 25.000 V
-
-15.000 µF (FILT positive and FILT negative caps next): 0805, X5R, 10.000 V or 16.000 V
+Part,Qty,Package,Unit Price (USD),Line Total (USD),Link
+ESP32-S3-WROOM-1U-N16R8,1,ESP32-S3-WROOM-1U,5.50,5.50,https://www.digikey.com/en/products/result?keywords=ESP32-S3-WROOM-1U-N16R8
+CS43131-CNZR,1,QFN-40,5.50,5.50,https://www.digikey.com/en/products/result?keywords=CS43131-CNZR
+TP4056-42-ESOP8,1,ESOP-8,0.20,0.20,https://www.lcsc.com/search?q=TP4056%20ESOP8
+AP2112K-3.3,1,SOT-23-5,0.25,0.25,https://www.digikey.com/en/products/result?keywords=AP2112K-3.3TRG1
+AP2112K-1.8,1,SOT-23-5,0.25,0.25,https://www.digikey.com/en/products/result?keywords=AP2112K-1.8TRG1
+TXU0304PW,1,TSSOP-14,0.55,0.55,https://www.digikey.com/en/products/result?keywords=TXU0304PWR
+TXS0102DCT,1,SSOP-8,0.55,0.55,https://www.digikey.com/en/products/result?keywords=TXS0102DCT
+PCA9555PW,1,TSSOP-24,1.20,1.20,https://www.digikey.com/en/products/result?keywords=PCA9555PW
+USBLC6-2SC6,1,SOT-23-6,0.35,0.35,https://www.digikey.com/en/products/result?keywords=USBLC6-2SC6
+22.5792 MHz crystal (6-7 pF CL),1,SMD 3225-4,0.60,0.60,https://www.digikey.com/en/products/result?keywords=22.5792MHz%203225%20crystal%207pF
+AO3401A,2,SOT-23,0.12,0.24,https://www.digikey.com/en/products/result?keywords=AO3401A
+BSS138,1,SOT-23,0.10,0.10,https://www.digikey.com/en/products/result?keywords=BSS138
+AO3400A,1,SOT-23,0.12,0.12,https://www.digikey.com/en/products/result?keywords=AO3400A
+B5819W Schottky Diode,1,SOD-123,0.15,0.15,https://www.digikey.com/en/products/result?keywords=B5819W%20SOD-123
+PESD5V0S1BB TVS Diode,2,SOD-323,0.20,0.40,https://www.digikey.com/en/products/result?keywords=PESD5V0S1BB
+HRO TYPE-C-31-M-12,1,USB-C 16P,0.45,0.45,https://www.lcsc.com/search?q=TYPE-C-31-M-12
+Molex 104031-0811,1,microSD SMD,2.20,2.20,https://www.digikey.com/en/products/result?keywords=104031-0811
+CUI SJ1-3535NG,1,3.5mm PTH,1.10,1.10,https://www.digikey.com/en/products/result?keywords=SJ1-3535NG
+Hirose FH12-12S-0.5SH(55),1,FPC 12P 0.5mm,1.40,1.40,https://www.digikey.com/en/products/result?keywords=FH12-12S-0.5SH
+E-Switch TL2201EEYA,3,DPDT PTH,1.15,3.45,https://www.digikey.com/en/products/result?keywords=TL2201EEYA
+Omron B3U-1000P,4,SMD Tact,0.45,1.80,https://www.digikey.com/en/products/result?keywords=B3U-1000P
+Omron B3S-1000,5,SMD Tact,0.55,2.75,https://www.digikey.com/en/products/result?keywords=B3S-1000
+Omron B3U-3000P,5,SMD Side-Act,0.55,2.75,https://www.digikey.com/en/products/result?keywords=B3U-3000P
+15 uF 10V X5R/X7R Capacitor,2,0805,0.20,0.40,https://www.digikey.com/en/products/result?keywords=15uF%2010V%200805%20X5R%20X7R
+10 uF Ceramic Capacitor,5,0805,0.10,0.50,https://www.digikey.com/en/products/result?keywords=10uF%2010V%200805%20X5R
+4.7 uF Ceramic Capacitor,2,0603,0.06,0.12,https://www.digikey.com/en/products/result?keywords=4.7uF%2010V%200603%20X5R
+2.2 uF X5R/X7R Capacitor,10,0603,0.05,0.50,https://www.digikey.com/en/products/result?keywords=2.2uF%2010V%200603%20X5R
+1 uF Ceramic Capacitor,1,0603,0.04,0.04,https://www.digikey.com/en/products/result?keywords=1uF%2010V%200603%20X5R
+0.1 uF Ceramic Capacitor,11,0603,0.02,0.22,https://www.digikey.com/en/products/result?keywords=0.1uF%2016V%200603%20X7R
+8.2 pF C0G Capacitor,2,0603,0.05,0.10,https://www.digikey.com/en/products/result?keywords=8.2pF%2050V%200603%20C0G
+4.7 Ohm Resistor,1,0603,0.02,0.02,https://www.digikey.com/en/products/result?keywords=4.7%20Ohm%200603%201%25
+22 Ohm Resistor,2,0603,0.02,0.04,https://www.digikey.com/en/products/result?keywords=22%20Ohm%200603%201%25
+220 Ohm Resistor,1,0603,0.02,0.02,https://www.digikey.com/en/products/result?keywords=220%20Ohm%200603%201%25
+2 kOhm Resistor,1,0603,0.02,0.02,https://www.digikey.com/en/products/result?keywords=2k%20Ohm%200603%201%25
+4.7 kOhm Resistor,4,0603,0.02,0.08,https://www.digikey.com/en/products/result?keywords=4.7k%20Ohm%200603%201%25
+5.1 kOhm Resistor,2,0603,0.02,0.04,https://www.digikey.com/en/products/result?keywords=5.1k%20Ohm%200603%201%25
+10 kOhm Resistor,10,0603,0.02,0.20,https://www.digikey.com/en/products/result?keywords=10k%20Ohm%200603%201%25
+47 kOhm Resistor,1,0603,0.02,0.02,https://www.digikey.com/en/products/result?keywords=47k%20Ohm%200603%201%25
+100 kOhm Resistor,4,0603,0.02,0.08,https://www.digikey.com/en/products/result?keywords=100k%20Ohm%200603%201%25
+ER-TFT2.79-2 2.79in IPS Display,1,12-pin 0.5mm FPC,9.50,9.50,https://www.buydisplay.com/search/result?q=ER-TFT2.79-2
+504050 3.7V 1000mAh LiPo Battery,1,50x40x5mm,6.50,6.50,https://www.amazon.com/s?k=504050+lipo+battery+3.7v+1000mah
+3D-Printed Enclosure (Case + Caps + Clip),1,Resin/SLA,14.00,14.00,
+0.55mm Two-Way Mirror Sheet,1,Laser-cut,4.00,4.00,https://www.amazon.com/s?k=two+way+mirror+acrylic+sheet+50%25
+M3 Screws,4,M3,0.15,0.60,https://www.amazon.com/s?k=M3+countersunk+machine+screws
+4-Layer PCB (JLCPCB),1,92.55x55.05mm,12.00,12.00,https://jlcpcb.com/
+TOTAL,,,,80.86,
