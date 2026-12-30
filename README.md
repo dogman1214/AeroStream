@@ -33,8 +33,8 @@ So I noticed that the market of mp3 players was saturated with iphone like slop,
 - **Controls:** 14 user buttons/toggles via `PCA9555PW` I²C expander (`0x20`) + hardware `POWER` latching switch + rear `BOOT`/`RST` tactile switches
 - **Power:** `504050` 1S LiPo (`TP4056` @ ~`0.58–0.60 A`, AN1149 load-sharing, `AP2112K-3.3` / `AP2112K-1.8` LDOs)
 - **PCB:** `92.55 × 55.05 mm`, 4-layer (`F.Cu`, `In1.Cu`, `In2.Cu`, `B.Cu`), active rev: `PCB/AeroStream/AeroStream_Ribbon_V2.kicad_pcb`
-- **Enclosure:** Two-part resin/3D-printed shell ([`3d model/AeroStream.blend`](3d%20model/AeroStream.blend), printable STLs in [`3d model/exports/`](3d%20model/exports/)) with 4× M3 fasteners, chrome trim rings, a laser-cuttable `0.55 mm` mirror front sheet, and a smooth curved detachable chrome jeans pocket clip (`AeroStream_Clip`)
-- **Manufacturing Files:** [`PCB/AeroStream/gerbers.zip`](PCB/AeroStream/gerbers.zip), [`PCB/AeroStream/AeroStream.step`](PCB/AeroStream/AeroStream.step), and [`BOM.csv`](BOM.csv)
+- **Enclosure:** Two-part resin/3D-printed shell ([`3d model/AeroStream.blend`](3d%20model/AeroStream.blend), printable STLs and AP214 STEP files in [`3d model/exports/`](3d%20model/exports/), combined [`AeroStream_Case_Assembly.step`](3d%20model/exports/AeroStream_Case_Assembly.step)) with 4× M3 fasteners, chrome trim rings, a laser-cuttable `0.55 mm` mirror front sheet, and a smooth curved detachable chrome jeans pocket clip (`AeroStream_Clip`)
+- **Manufacturing Files:** [`PCB/AeroStream/gerbers.zip`](PCB/AeroStream/gerbers.zip), [`PCB/AeroStream/AeroStream_Ribbon_V2.step`](PCB/AeroStream/AeroStream_Ribbon_V2.step), and [`BOM.csv`](BOM.csv)
 
 ---
 
