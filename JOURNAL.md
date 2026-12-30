@@ -86,3 +86,33 @@ IM so sorry but I do remember I was working 9-12, but I didn't record so I don't
 <img width="236" height="87" alt="image" src="https://github.com/user-attachments/assets/a671f29e-4b86-4a07-8f72-1fcaddb043a5" />
 
 **Total time spent: 3 hours**
+
+# 12/29/2026: AND 12/28. Finishing things up. Everything
+So the deadline for Forge is coming up, and I basically finished the project in these last two days. Since it is winter break, i sat down and grinded trhoughout the w hole day for the span of the theser two days. Im going to pretty much summarize what happened here.
+
+So, I was working on the PCB and all, and I thought I finished it, all nice and dandy. So i went along and started the whole process of making the case, using blender (I know, not parametric, but I know blender the best). I started making the outline, positioning the screen with like the mounts and all, and I noticed, everythign sandwitched together, the whoel thing was getting pretty damn thick. On the verge of 30mm. This included an 80450 battery, pcb, the 1x08 connector, and the screen. 
+<img width="1362" height="713" alt="Screenshot 2026-12-28 212636" src="https://github.com/user-attachments/assets/9b047403-8067-49b8-8d95-757016b46efe" />
+That was way too thick, so I started seeing whether I could find thinner 1x08 connectors, like I found one 3.8 or so mm tall, and I swapped to a thinner 504050 battery, but that still wasn't sufficing, coming in at around 20mm thick. I wanted to get around 15mm, like the Snowsky Echo. But, there wasn't any way to slim it down even more, until I realized that I could just use a screen with the ribbon type connector instead of the 1x08 connector, that'll slim things down. So I duplicated the pcb, since I didn't wanna mess up the initial in case things went wrong, and swapped out the connector with the ribbon, and swapped out the screen with the ribbonv ersion. It was a 12pin connector, looked like this:
+<img width="296" height="101" alt="image" src="https://github.com/user-attachments/assets/af96526d-7f32-4dca-94f9-b3166d65d04a" />
+
+So I got up and started wiring everything like that, you know, ppinned eveyrhtingh to their respective place. Since it had 12 pins, I had to wrie extra pins like R_BL, Q_BL, and whatnot (which added even more wiring complications). On the note of wiring, since I wanted the best audio quality there could be, I wanted there to b e no like distortion due to wires coinciding near each other. I rerouted wires that went underneat the Y1 crystal, I made sure that there was a ground plane and all, and filled up in1.cu as well as in2.cu with ground plane, sot hat tehre is maximum like noise isolation idkw what you call it but yeah. I optimized wire lengths (involving making HPREFA wire squiggly to match length of HPREFB)
+
+heree is the new revised ribbonc able that I had to wire n all: <img width="543" height="499" alt="Screenshot 2026-12-28 232415" src="https://github.com/user-attachments/assets/88e2a13c-7adc-45bf-adba-fe7eeb0a62d4" />. 
+
+So then that was all dandy and nice, now I had tyo actually make the case. So, well, I made it. I added the D-pad and evberything n did allat, created toggle switches and the case, added the classic beveled edges. Lookls like anice and simple case: <img width="1277" height="1048" alt="Screenshot 2026-12-28 213029" src="https://github.com/user-attachments/assets/c80bb154-f4d9-45a2-a268-c8c43e9efbcf" />
+
+But then, I noticed, the design was too bnoring. It didn't haved my own ring to it, yk? It was jsut another generic white case, pager-style device that just functioned the way I wanted to. So I tried thinking of designs I liked, soemthing I could inspire offa, some being these:<img width="448" height="331" alt="Screenshot 2026-12-28 212734" src="https://github.com/user-attachments/assets/c33f254c-9ae9-4a18-be73-18f9058a5747" />
+<img width="533" height="255" alt="Screenshot 2026-12-28 221815" src="https://github.com/user-attachments/assets/9c297350-e1f0-49a6-93e5-79f1077fbff4" />
+
+And then I finally landed back on the Sony NW A1000, like how the first post showed. I really don't know why I forgot that that was my design goal. So uh, I set off to create that sorta design, but then I came across another hiccup. Since I wanted ot get that ufl lcircular D-pad look, the two baby buttons to the rright of the dpad were colliding, prhibiting me from aking a full circle:
+<img width="1312" height="466" alt="Screenshot 2026-12-28 213747" src="https://github.com/user-attachments/assets/f3e6463a-09e9-4251-8650-c5053a458df5" />
+So thenm i went all the way back to the pcb once more, and justg shifted the two buttons (EQ and Back, by the way) to the right, just needed some minor wiring tweaking and eveyrhting nothing major (for the bottom button, the top button I had to move the voltage divider and al thsoe thingamajigs outta the way , whiuch involved some more reouring), and then viola, I was able to make a full circle.
+
+Since I wanted that mirror scheme, where teh screen stays hidden, there'll be a lazer cut acrylic type glass which is like a one-way mirror I guess, semi-reflective, that I'll put on top of the case. So I designed and modeled to match that aesthetic, and eveyrhtings all nice and dandy. And then... I realized, what if I wanna like attach the mp3 player to my belt? rthat would bne amazing and stylish, easily accessible while having the ultimate larp, so I added this detachabvle clib undertneath, so that you could lay it flat when you wanna, or just clip it into your pants for easy access. Yeahj all nice!
+
+
+
+<img width="1126" height="790" alt="Screenshot 2026-12-29 153513" src="https://github.com/user-attachments/assets/f98ba284-f216-4e6a-8105-adc2500691b7" />
+
+**Total time spent: 10 hours**
+
