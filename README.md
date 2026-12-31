@@ -94,8 +94,3 @@ Although the firmware isn't tested yet, as I don't have the physical product yet
 | Front sheet | 1 | `0.55 mm` two-way mirror sheet | Laser-cut | Dead-front faceplate (no screen cutout) |
 
 ---
-
-## Credits
-
-- **Datasheets & Reference Designs:** Cirrus Logic (`CS43131`), Espressif (`ESP32-S3-WROOM-1U`), Texas Instruments (`TXU0304`, `TXS0102`), NXP (`PCA9555`), Microchip AN1149 (USB/battery load sharing), EastRising / BuyDisplay (`ER-TFT2.79-2`), Hirose (`FH12-12S-0.5SH`), Molex (`104031-0811`).
-- **Tools:** KiCad 10, Blender, VS Code + PlatformIO.
