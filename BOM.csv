@@ -1,47 +1,47 @@
 Part,Qty,Package,Unit Price (USD),Line Total (USD),Link
-ESP32-S3-WROOM-1U-N16R8,1,ESP32-S3-WROOM-1U,5.50,5.50,https://www.digikey.com/en/products/result?keywords=ESP32-S3-WROOM-1U-N16R8
-CS43131-CNZR,1,QFN-40,5.50,5.50,https://www.digikey.com/en/products/result?keywords=CS43131-CNZR
-TP4056-42-ESOP8,1,ESOP-8,0.20,0.20,https://www.lcsc.com/search?q=TP4056%20ESOP8
-AP2112K-3.3,1,SOT-23-5,0.25,0.25,https://www.digikey.com/en/products/result?keywords=AP2112K-3.3TRG1
-AP2112K-1.8,1,SOT-23-5,0.25,0.25,https://www.digikey.com/en/products/result?keywords=AP2112K-1.8TRG1
-TXU0304PW,1,TSSOP-14,0.55,0.55,https://www.digikey.com/en/products/result?keywords=TXU0304PWR
-TXS0102DCT,1,SSOP-8,0.55,0.55,https://www.digikey.com/en/products/result?keywords=TXS0102DCT
-PCA9555PW,1,TSSOP-24,1.20,1.20,https://www.digikey.com/en/products/result?keywords=PCA9555PW
-USBLC6-2SC6,1,SOT-23-6,0.35,0.35,https://www.digikey.com/en/products/result?keywords=USBLC6-2SC6
-22.5792 MHz crystal (6-7 pF CL),1,SMD 3225-4,0.60,0.60,https://www.digikey.com/en/products/result?keywords=22.5792MHz%203225%20crystal%207pF
-AO3401A,2,SOT-23,0.12,0.24,https://www.digikey.com/en/products/result?keywords=AO3401A
-BSS138,1,SOT-23,0.10,0.10,https://www.digikey.com/en/products/result?keywords=BSS138
-AO3400A,1,SOT-23,0.12,0.12,https://www.digikey.com/en/products/result?keywords=AO3400A
-B5819W Schottky Diode,1,SOD-123,0.15,0.15,https://www.digikey.com/en/products/result?keywords=B5819W%20SOD-123
-PESD5V0S1BB TVS Diode,2,SOD-323,0.20,0.40,https://www.digikey.com/en/products/result?keywords=PESD5V0S1BB
-HRO TYPE-C-31-M-12,1,USB-C 16P,0.45,0.45,https://www.lcsc.com/search?q=TYPE-C-31-M-12
-Molex 104031-0811,1,microSD SMD,2.20,2.20,https://www.digikey.com/en/products/result?keywords=104031-0811
-CUI SJ1-3535NG,1,3.5mm PTH,1.10,1.10,https://www.digikey.com/en/products/result?keywords=SJ1-3535NG
-Hirose FH12-12S-0.5SH(55),1,FPC 12P 0.5mm,1.40,1.40,https://www.digikey.com/en/products/result?keywords=FH12-12S-0.5SH
-E-Switch TL2201EEYA,3,DPDT PTH,1.15,3.45,https://www.digikey.com/en/products/result?keywords=TL2201EEYA
-Omron B3U-1000P,4,SMD Tact,0.45,1.80,https://www.digikey.com/en/products/result?keywords=B3U-1000P
-Omron B3S-1000,5,SMD Tact,0.55,2.75,https://www.digikey.com/en/products/result?keywords=B3S-1000
-Omron B3U-3000P,5,SMD Side-Act,0.55,2.75,https://www.digikey.com/en/products/result?keywords=B3U-3000P
-15 uF 10V X5R/X7R Capacitor,2,0805,0.20,0.40,https://www.digikey.com/en/products/result?keywords=15uF%2010V%200805%20X5R%20X7R
-10 uF Ceramic Capacitor,5,0805,0.10,0.50,https://www.digikey.com/en/products/result?keywords=10uF%2010V%200805%20X5R
-4.7 uF Ceramic Capacitor,2,0603,0.06,0.12,https://www.digikey.com/en/products/result?keywords=4.7uF%2010V%200603%20X5R
-2.2 uF X5R/X7R Capacitor,10,0603,0.05,0.50,https://www.digikey.com/en/products/result?keywords=2.2uF%2010V%200603%20X5R
-1 uF Ceramic Capacitor,1,0603,0.04,0.04,https://www.digikey.com/en/products/result?keywords=1uF%2010V%200603%20X5R
-0.1 uF Ceramic Capacitor,11,0603,0.02,0.22,https://www.digikey.com/en/products/result?keywords=0.1uF%2016V%200603%20X7R
-8.2 pF C0G Capacitor,2,0603,0.05,0.10,https://www.digikey.com/en/products/result?keywords=8.2pF%2050V%200603%20C0G
-4.7 Ohm Resistor,1,0603,0.02,0.02,https://www.digikey.com/en/products/result?keywords=4.7%20Ohm%200603%201%25
-22 Ohm Resistor,2,0603,0.02,0.04,https://www.digikey.com/en/products/result?keywords=22%20Ohm%200603%201%25
-220 Ohm Resistor,1,0603,0.02,0.02,https://www.digikey.com/en/products/result?keywords=220%20Ohm%200603%201%25
-2 kOhm Resistor,1,0603,0.02,0.02,https://www.digikey.com/en/products/result?keywords=2k%20Ohm%200603%201%25
-4.7 kOhm Resistor,4,0603,0.02,0.08,https://www.digikey.com/en/products/result?keywords=4.7k%20Ohm%200603%201%25
-5.1 kOhm Resistor,2,0603,0.02,0.04,https://www.digikey.com/en/products/result?keywords=5.1k%20Ohm%200603%201%25
-10 kOhm Resistor,10,0603,0.02,0.20,https://www.digikey.com/en/products/result?keywords=10k%20Ohm%200603%201%25
-47 kOhm Resistor,1,0603,0.02,0.02,https://www.digikey.com/en/products/result?keywords=47k%20Ohm%200603%201%25
-100 kOhm Resistor,4,0603,0.02,0.08,https://www.digikey.com/en/products/result?keywords=100k%20Ohm%200603%201%25
-ER-TFT2.79-2 2.79in IPS Display,1,12-pin 0.5mm FPC,9.50,9.50,https://www.buydisplay.com/search/result?q=ER-TFT2.79-2
-504050 3.7V 1000mAh LiPo Battery,1,50x40x5mm,6.50,6.50,https://www.amazon.com/s?k=504050+lipo+battery+3.7v+1000mah
+ESP32-S3-WROOM-1U-N16R8,1,ESP32-S3-WROOM-1U,5.50,5.50,https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-WROOM-1U-N16R8/16162641
+CS43131-CNZ,1,QFN-40,5.50,5.50,https://www.digikey.com/en/products/detail/cirrus-logic-inc/CS43131-CNZ/7388594
+TP4056-42-ESOP8,1,ESOP-8,0.20,0.20,https://www.lcsc.com/product-detail/C16581.html
+AP2112K-3.3TRG1,1,SOT-23-5,0.25,0.25,https://www.digikey.com/en/products/detail/diodes-incorporated/AP2112K-3-3TRG1/4470746
+AP2112K-1.8TRG1,1,SOT-23-5,0.25,0.25,https://www.digikey.com/en/products/detail/diodes-incorporated/AP2112K-1-8TRG1/4470745
+TXU0304PWR,1,TSSOP-14,0.55,0.55,https://www.digikey.com/en/products/detail/texas-instruments/TXU0304PWR/14641423
+TXS0102DCTR,1,SSOP-8,0.55,0.55,https://www.digikey.com/en/products/detail/texas-instruments/TXS0102DCTR/1632642
+"PCA9555PW,118",1,TSSOP-24,1.20,1.20,https://www.digikey.com/en/products/detail/nxp-usa-inc/PCA9555PW-118/735672
+USBLC6-2SC6,1,SOT-23-6,0.35,0.35,https://www.digikey.com/en/products/detail/stmicroelectronics/USBLC6-2SC6/1040559
+CX3225GB22579D0HEQCC (22.5792 MHz 8pF),1,SMD 3225-4,0.60,0.60,https://www.digikey.com/en/products/detail/kyocera-avx/CX3225GB22579D0HEQCC/4453872
+AO3401A,2,SOT-23,0.12,0.24,https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3401A/1855773
+BSS138,1,SOT-23,0.10,0.10,https://www.digikey.com/en/products/detail/onsemi/BSS138/244210
+AO3400A,1,SOT-23,0.12,0.12,https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3400A/1855772
+B5819W Schottky Diode,1,SOD-123,0.15,0.15,https://www.digikey.com/en/products/detail/good-ark-semiconductor/B5819W/18648698
+"PESD5V0S1BA,115 Bidirectional TVS",2,SOD-323,0.20,0.40,https://www.digikey.com/en/products/detail/nexperia-usa-inc/PESD5V0S1BA-115/1157463
+HRO TYPE-C-31-M-12,1,USB-C 16P,0.45,0.45,https://www.lcsc.com/product-detail/USB-Connectors_Korean-Hroparts-Elec-TYPE-C-31-M-12_C165948.html
+Molex 104031-0811,1,microSD SMD,2.20,2.20,https://www.digikey.com/en/products/detail/molex/1040310811/2370379
+Same Sky SJ1-3535NG,1,3.5mm PTH,1.10,1.10,https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/SJ1-3535NG/738699
+Hirose FH12-12S-0.5SH(55),1,FPC 12P 0.5mm,1.40,1.40,https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/FH12-12S-0-5SH-55/1110316
+E-Switch TL2201EEYA,3,DPDT PTH,1.15,3.45,https://www.digikey.com/en/products/detail/e-switch/TL2201EEYA/1805496
+Omron B3U-1000P,4,SMD Tact,0.45,1.80,https://www.digikey.com/en/products/detail/aratas-formerly-omron-components/B3U-1000P/1534338
+Omron B3S-1000,5,SMD Tact,0.55,2.75,https://www.digikey.com/en/products/detail/aratas-formerly-omron-components/B3S-1000/20686
+Omron B3U-3000P,5,SMD Side-Act,0.55,2.75,https://www.digikey.com/en/products/detail/aratas-formerly-omron-components/B3U-3000P/1534340
+TDK C2012X5R1A156M085AC (15 uF 10V X5R),2,0805,0.20,0.40,https://www.digikey.com/en/products/detail/tdk/C2012X5R1A156M085AC/3951598
+Murata GRM21BR61A106KE19L (10 uF 10V X5R),5,0805,0.10,0.50,https://www.digikey.com/en/products/detail/murata-electronics/GRM21BR61A106KE19L/586719
+Murata GRM188R61A475KE15D (4.7 uF 10V X5R),2,0603,0.06,0.12,https://www.digikey.com/en/products/detail/murata-electronics/GRM188R61A475KE15D/5027562
+Murata GRM188R61A225KE34D (2.2 uF 10V X5R),10,0603,0.05,0.50,https://www.digikey.com/en/products/detail/murata-electronics/GRM188R61A225KE34D/587056
+Murata GRM188R61A105KA61D (1 uF 10V X5R),1,0603,0.04,0.04,https://www.digikey.com/en/products/detail/murata-electronics/GRM188R61A105KA61D/587071
+Murata GRM188R71C104KA01D (0.1 uF 16V X7R),11,0603,0.02,0.22,https://www.digikey.com/en/products/detail/murata-electronics/GRM188R71C104KA01D/587060
+Murata GRM1885C1H8R2DZ01D (8.2 pF 50V C0G),2,0603,0.05,0.10,https://www.digikey.com/en/products/detail/murata-electronics/GRM1885C1H8R2DZ01D/586927
+Yageo RC0603FR-074R7L (4.7 Ohm 1%),1,0603,0.02,0.02,https://www.digikey.com/en/products/detail/yageo/RC0603FR-074R7L/5918374
+Yageo RC0603FR-0722RL (22 Ohm 1%),2,0603,0.02,0.04,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0722RL/727055
+Yageo RC0603FR-07220RL (220 Ohm 1%),1,0603,0.02,0.02,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07220RL/727061
+Yageo RC0603FR-072KL (2 kOhm 1%),1,0603,0.02,0.02,https://www.digikey.com/en/products/detail/yageo/RC0603FR-072KL/727009
+Yageo RC0603FR-074K7L (4.7 kOhm 1%),4,0603,0.02,0.08,https://www.digikey.com/en/products/detail/yageo/RC0603FR-074K7L/727212
+Yageo RC0603FR-075K1L (5.1 kOhm 1%),2,0603,0.02,0.04,https://www.digikey.com/en/products/detail/yageo/RC0603FR-075K1L/727268
+Yageo RC0603FR-0710KL (10 kOhm 1%),10,0603,0.02,0.20,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880
+Yageo RC0603FR-0747KL (47 kOhm 1%),1,0603,0.02,0.02,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0747KL/727253
+Yageo RC0603FR-07100KL (100 kOhm 1%),4,0603,0.02,0.08,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100KL/726889
+ER-TFT2.79-2 2.79in IPS Display,1,12-pin 0.5mm FPC,9.50,9.50,https://www.buydisplay.com/2-79-inch-142x428-resolution-ips-tft-lcd-display-nv3007-4-wire-spi
+504050 3.7V LiPo Battery,1,50x40x5mm,6.50,6.50,https://www.ebay.com/itm/237201347927
 3D-Printed Enclosure (Case + Caps + Clip),1,Resin/SLA,14.00,14.00,
-0.55mm Two-Way Mirror Sheet,1,Laser-cut,4.00,4.00,https://www.amazon.com/s?k=two+way+mirror+acrylic+sheet+50%25
-M3 Screws,4,M3,0.15,0.60,https://www.amazon.com/s?k=M3+countersunk+machine+screws
+Two-Way Mirror Acrylic Sheet,1,Laser-cut,4.00,4.00,https://www.canalplastic.com/products/see-thru-mirror-acrylic-sheet
+NBK SETS-M3-12 Flat Head Screws,4,M3 x 12mm,0.15,0.60,https://www.digikey.com/en/products/detail/nbk-america-llc/SETS-M3-12/23315555
 4-Layer PCB (JLCPCB),1,92.55x55.05mm,12.00,12.00,https://jlcpcb.com/
 TOTAL,,,,80.86,
