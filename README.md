@@ -7,6 +7,7 @@
 So I noticed that the market of MP3 players was saturated with iPhone-like slop, just a big screen (basically a phone), which had no incentives over not using my current phone. The market for used Sony MP3 players is extremely inflated in price, and there aren't many DAP that aren't screen-oriented, the only example being Fiio Snowsky Echo. I wanted the type of DAP like the Sony MP3 players, so I mimicked that design. Also, this is going to be semi-affordable, aiming for a price of under $100.
 
 ### How to use it
+
 Although the firmware isn't tested yet, as I don't have the physical product yet, I'm aiming to have a d-pad to navigate the main menus, which is playlist browsing and all the settings, with the EQ button and Back button to assist. There are 3 toggle switches: 1 for power, the other two for shuffle and repeat settings. There is a series of buttons on the top for volume, pause/play, skip/prev, and a microSD card slot on the top. To load songs you just make folders in the microSD card per playlist, and load them with songs. Im aiming for it to be pretty simple and intuitive.
 ---
 
