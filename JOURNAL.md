@@ -117,3 +117,11 @@ Since I wanted that mirror scheme, where teh screen stays hidden, there'll be a 
 
 **Total time spent: 10 hours**
 
+# 12/31/2026: Happy new year! Wrappig up submitting the project.
+So, with the assistance of AI, I set up the firmware and everything. What it does is that when it boots, it turns off BT and WIFI immediately (Not using it, perhaps add BT functionality later), to save battery since not using it, configures the I2S into 32 bit stereo, even though IK most songs aint gonna even touch 16 bits. It mounts the MicroSD, and I configured the controls like PLAY, CENTER, SKIP, LEFT, RIGHt, and all of that sort. I set up battery status logging and all, so looks like shuld be good to go. Albeit I do acklowledge that it will need tweaking once I flash the firmware on the physical product.
+
+Aside from that, I set up the github, created the proper bom with the links and everthing, have the proper structure and exported the proper files and eveyrhting, Cross referecing with Forge Docs, and everthing looks good to go. I think I'll submit it now. Wish me luck!
+<img width="1526" height="1310" alt="image" src="https://github.com/user-attachments/assets/b80f818b-127b-4539-9706-88c9ff61cf7a" />
+
+**Total time spent: 1 hour**
+
